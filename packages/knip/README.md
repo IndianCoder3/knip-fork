@@ -10,7 +10,7 @@
 <div align="center">
 
 [![NPM Version][2]][1] [![NPM Downloads][3]][1] [![GitHub Repo stars][5]][4]
-[![License][7]][6] [![Contributors][9]][8] [![PRs welcome][11]][10]
+[![License][7]][6] [![Contributors][9]][8]
 
 </div>
 
@@ -94,16 +94,15 @@ following projects:
 - [json-parse-even-better-errors][29] ([MIT][30])
 
 [1]: https://www.npmx.dev/package/knip
-[2]: https://img.shields.io/npm/v/knip?style=for-the-badge&color=f56e0f&logo=npm&logoColor=white
-[3]: https://img.shields.io/npm/dm/knip?style=for-the-badge&color=f56e0f&logo=npm&logoColor=white
+[2]: https://img.shields.io/npm/v/knip?style=flat&color=f56e0f&logo=npm&logoColor=white
+[3]: https://img.shields.io/npm/dm/knip?style=flat&color=f56e0f&logo=npm&logoColor=white
 [4]: https://github.com/webpro-nl/knip
-[5]: https://img.shields.io/github/stars/webpro-nl/knip?style=for-the-badge&color=f56e0f&logo=github&logoColor=white
+[5]: https://img.shields.io/github/stars/webpro-nl/knip?style=flat&color=f56e0f&logo=github&logoColor=white
 [6]: ./LICENSE
-[7]: https://img.shields.io/badge/license-ISC-f56e0f?style=for-the-badge&logo=git&logoColor=white
+[7]: https://img.shields.io/badge/license-ISC-f56e0f?style=flat&logo=git&logoColor=white
 [8]: https://github.com/webpro-nl/knip/graphs/contributors
-[9]: https://img.shields.io/github/contributors/webpro-nl/knip?style=for-the-badge&color=f56e0f&logo=github&logoColor=white
+[9]: https://img.shields.io/github/contributors/webpro-nl/knip?style=flat&color=f56e0f&logo=github&logoColor=white
 [10]: https://github.com/webpro-nl/knip/blob/main/.github/CONTRIBUTING.md
-[11]: https://img.shields.io/badge/PRs-welcome-f56e0f?style=for-the-badge&logo=git&logoColor=white
 [12]: https://knip.dev/reference/plugins
 [13]: https://knip.dev/overview/getting-started
 [14]: https://knip.dev
